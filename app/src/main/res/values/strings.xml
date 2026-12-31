@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">星枢</string>
+    <string name="accessibility_label">星枢界面操作</string>
+    <string name="accessibility_desc">用于在用户授权后读取屏幕控件并执行点击、滑动、输入操作，以完成用户下达的自动化任务。仅在用户明确开启并逐次确认时使用。</string>
+</resources>
